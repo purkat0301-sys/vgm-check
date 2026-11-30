@@ -1,0 +1,6 @@
+5 container row(s): 4 error(s), 1 warning(s)
+  TCLU7654321: error: vgm-mismatch: row 2: declared VGM 15000 != tare 2300 + cargo 12500 + dunnage 0 (computed 14800, delta 200)
+  FCIU1111111: error: vgm-lt-tare: row 3: declared VGM 2000 is less than tare 2400
+  FCIU1111111: error: vgm-mismatch: row 3: declared VGM 2000 != tare 2400 + cargo 10000 + dunnage 0 (computed 12400, delta 10400)
+  CAIU2222222: error: missing-cargo: row 4: cargo is empty (needed for method 2)
+  HLXU3333333: warning: missing-method: row 5: VGM method is empty; treated as method 2
